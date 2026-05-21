@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bfjgxqgu3013y" path="res://assets/images/player/Idle (32x32).png" id="2_sweqy"]
 [ext_resource type="Texture2D" uid="uid://dfcepkly8q407" path="res://assets/images/player/Jump (32x32).png" id="3_2hs0m"]
 [ext_resource type="Texture2D" uid="uid://kycrek2wp616" path="res://assets/images/player/Run (32x32).png" id="4_1jxqw"]
+[ext_resource type="AudioStream" uid="uid://djerh3bq15uwt" path="res://assets/sounds/death.wav" id="6_tuyoq"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dw050"]
 atlas = ExtResource("1_hqtel")
@@ -261,3 +262,6 @@ shape = SubResource("RectangleShape2D_qlg0r")
 one_way_collision = true
 
 [node name="JumpSound" type="AudioStreamPlayer2D" parent="." unique_id=2131339959]
+
+[node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=815221095]
+stream = ExtResource("6_tuyoq")
